@@ -122,7 +122,7 @@ export const resumeConfig: ResumeConfig = {
   },
 
   dates: {
-    ongoing: "current-year",
+    ongoing: "Present",
   },
 
   summary: {
