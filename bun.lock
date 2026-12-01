@@ -245,7 +245,6 @@
     "esbuild",
     "@prisma/engines",
     "@clerk/shared",
-    "onnxruntime-node",
     "prisma",
   ],
   "packages": {
