@@ -436,9 +436,29 @@
   ],
   "awards": [
     {
+      "title": "CrossOver passed 25 million downloads, featured in the Microsoft Store and Snap Store",
+      "awarder": "GitHub Releases",
+      "date": "2026-11-01"
+    },
+    {
+      "title": "1.1 million npm downloads across 52 open-source packages",
+      "awarder": "npm",
+      "date": "2026-11-01"
+    },
+    {
       "title": "Arctic Code Vault Contributor",
-      "awarder": "Github",
+      "awarder": "GitHub",
       "date": "2020-01-01"
+    },
+    {
+      "title": "Built the HackPack v4 hardware badge for the SIGNAL conference",
+      "awarder": "Twilio",
+      "date": "2018-10-01"
+    },
+    {
+      "title": "Hosted Charlotte's first drone race, a Drone Nationals qualifier",
+      "awarder": "Flymore",
+      "date": "2016-07-01"
     }
   ],
   "certificates": [],

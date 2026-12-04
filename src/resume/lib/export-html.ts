@@ -136,7 +136,7 @@ export function buildHtmlContent(data: ExportData): string {
           `<p><strong>${esc(a.title)}</strong> — ${esc(a.awarder)}, ${new Date(a.date).getUTCFullYear()}</p>`
       )
       .join("\n");
-    personalBlocks.push(subEntry("AWARDS", rows));
+    personalBlocks.push(subEntry("RECOGNITION", rows));
   }
 
   const referencesBlock =
