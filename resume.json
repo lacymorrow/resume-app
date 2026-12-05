@@ -209,16 +209,6 @@
   ],
   "work": [
     {
-      "name": "Crocs",
-      "position": "Applied AI Engineer",
-      "startDate": "2026-10",
-      "summary": "Contract - Building AI workloads for Crocs. Lead engineer on a website merchandising intake platform that turns merchandising requests into Jira work and Salesforce Commerce Cloud (SFCC) updates, prototyped as a conversational agent on the Claude Agent SDK. Designing a reusable template and layered AI landing zone (core, team, workload) for future AI projects. Azure AI Foundry, Power Automate, Claude, Agent SDK, Python, TypeScript, Next.js, Jira, Salesforce Commerce Cloud",
-      "url": "https://www.crocs.com/",
-      "location": "Remote",
-      "sector": "Retail",
-      "type": "Consulting"
-    },
-    {
       "name": "American City Business Journals",
       "position": "Backend Developer + Agentic Engineer",
       "startDate": "2025-12",
