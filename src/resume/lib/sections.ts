@@ -134,7 +134,7 @@ export const DEFAULT_SECTIONS: SectionDefinition[] = [
     renderer: "credentials",
     enabled: false,
   },
-  { key: "awards", label: "Awards", source: "awards", renderer: "credentials", enabled: true },
+  { key: "awards", label: "Recognition", source: "awards", renderer: "credentials", enabled: true },
   {
     key: "languages",
     label: "Languages",

@@ -166,7 +166,7 @@ export function exportDocx(data: ExportData, filename: string) {
     }
   }
   if (filters.sections.awards && data.awards.length > 0) {
-    body += sectionLabel("Awards");
+    body += sectionLabel("Recognition");
     for (const award of data.awards) {
       body += para(
         run(award.title, { bold: true, size: 9.5, color: INK }) +

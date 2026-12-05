@@ -435,7 +435,7 @@ export async function buildPdfDoc(data: ExportData): Promise<jsPDF> {
     }
     if (filters.sections.awards && data.awards.length > 0) {
       ensure(doc, cur, 24);
-      drawSubLabel(doc, cur.y, "AWARDS");
+      drawSubLabel(doc, cur.y, "RECOGNITION");
       for (const award of data.awards) {
         setStyle(doc, 9, "normal", BODY);
         doc.setFont("helvetica", "bold");
