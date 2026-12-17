@@ -4,6 +4,7 @@ import { NuqsAdapter } from "nuqs/adapters/react";
 import type React from "react";
 import { instrumentSans, instrumentSerif } from "@/config/fonts";
 import { metadata as defaultMetadata, viewport as sharedViewport } from "@/config/metadata";
+import { UmamiAnalytics } from "@/lib/umami/umami-analytics";
 import { resumeConfig } from "@/resume/inputs";
 import "@/styles/globals.css";
 
@@ -42,6 +43,7 @@ export default function ResumeRootLayout({ children }: { children: React.ReactNo
         <ViewTransitions>
           <NuqsAdapter>{children}</NuqsAdapter>
         </ViewTransitions>
+        <UmamiAnalytics />
       </body>
     </html>
   );
